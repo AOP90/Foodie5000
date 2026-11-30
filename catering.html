@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171714">
+  <meta name="description" content="Book foodie5000 for a private party, wedding, or corporate event in the North Canton area.">
+  <title>Catering — foodie5000</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="foodie5000 home"><span class="brand-mark">f</span><span>foodie<br>5000<span class="brand-period">.</span></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span></span><span></span></button>
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home<span>01</span></a>
+      <a href="menu.html">The menu<span>02</span></a>
+      <a class="active" href="catering.html">Catering<span>03</span></a>
+      <a class="nav-cta" href="menu.html#combos">Order online <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main class="inner-page">
+    <section class="page-hero catering-hero">
+      <p class="eyebrow"><span class="live-dot"></span> YOU BRING THE PEOPLE, WE'LL BRING THE WINGS</p>
+      <h1>Good times<br>are <span>booked.</span></h1>
+      <p>From backyard birthdays to big-day celebrations and office parties, roll in foodie5000 and feed your favorite people.</p>
+      <span class="page-number">03 / CATERING</span>
+    </section>
+
+    <section class="catering-content section-wrap">
+      <div class="catering-copy">
+        <p class="eyebrow">LET'S MAKE A LITTLE NOISE</p>
+        <h2>Wings make<br>the <span>gathering.</span></h2>
+        <p>We bring the truck, the crew, and a spread built for your guest list. Tell us the basics and we'll follow up to talk date, menu, and all the saucy details.</p>
+        <div class="event-tags"><span>PRIVATE PARTIES</span><span>WEDDINGS</span><span>WORK EVENTS</span></div>
+        <p class="contact-small">Planning ahead helps — send your request at least two weeks before your event.</p>
+      </div>
+      <form class="booking-form" id="booking-form">
+        <p class="eyebrow">TELL US ABOUT IT</p>
+        <label for="name">Your name</label>
+        <input id="name" name="name" type="text" autocomplete="name" placeholder="How should we address you?" required>
+        <label for="email">Email address</label>
+        <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+        <div class="form-row">
+          <div><label for="event-date">Event date</label><input id="event-date" name="eventDate" type="date" required></div>
+          <div><label for="guests">Estimated guests</label><input id="guests" name="guests" type="number" min="1" max="2000" placeholder=" e.g. 75" required></div>
+        </div>
+        <button class="button button-orange form-submit" type="submit">Send an inquiry <span aria-hidden="true">↗</span></button>
+        <p class="form-disclaimer">Demo form: submissions are not sent to an inbox until a form service or backend is connected.</p>
+        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="index.html"><span class="brand-mark">f</span><span>foodie<br>5000<span class="brand-period">.</span></span></a>
+    <p>Good food, wherever you find us.<br><span>© 2026 foodie5000 · North Canton, OH</span></p>
+    <div class="footer-links"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="contact.html">Contact</a><a href="newsletter.html">Newsletter</a><a href="suggestion.html">Suggestions</a></div>
+  </footer>
+</body>
+</html>

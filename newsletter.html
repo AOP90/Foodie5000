@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171714">
+  <meta name="description" content="Sign up for Foodie5000 news, menu updates, and food truck schedule announcements.">
+  <title>Newsletter — Foodie5000</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Foodie5000 home"><span class="brand-mark">f</span><span>foodie<br>5000<span class="brand-period">.</span></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span></span><span></span></button>
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home<span>01</span></a><a href="menu.html">The menu<span>02</span></a><a href="catering.html">Catering<span>03</span></a><a class="nav-cta" href="menu.html#combos">Order online <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main class="inner-page">
+    <section class="page-hero">
+      <p class="eyebrow"><span class="live-dot"></span> GOOD NEWS, DELIVERED</p>
+      <h1>Stay in<br><span>the know.</span></h1>
+      <p>New stops, fresh menu drops, and the occasional excuse to eat wings. Straight to your inbox.</p>
+      <span class="page-number">05 / NEWSLETTER</span>
+    </section>
+    <section class="standalone-content section-wrap">
+      <form class="booking-form standalone-form" data-demo-form>
+        <p class="eyebrow">GET THE FOODIE UPDATE</p>
+        <label for="newsletter-name">First name <span>(optional)</span></label>
+        <input id="newsletter-name" name="name" type="text" autocomplete="given-name" placeholder="What should we call you?">
+        <label for="newsletter-email">Email address</label>
+        <input id="newsletter-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+        <label class="consent-label"><input name="consent" type="checkbox" required> Yes, email me Foodie5000 updates. I can unsubscribe anytime.</label>
+        <button class="button button-orange" type="submit">Sign me up <span aria-hidden="true">↗</span></button>
+        <p class="form-disclaimer">Demo form: connect a newsletter platform to collect subscriptions. Your details aren't sent anywhere yet.</p>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <a class="brand" href="index.html"><span class="brand-mark">f</span><span>foodie<br>5000<span class="brand-period">.</span></span></a>
+    <p>Good food, wherever you find us.<br><span>© 2026 Foodie5000 · North Canton, OH</span></p>
+    <div class="footer-links"><a href="menu.html">Menu</a><a href="catering.html">Catering</a><a href="contact.html">Contact</a><a href="suggestion.html">Suggestions</a></div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171714">
+  <meta name="description" content="Share a menu idea, location request, or other suggestion with Foodie5000.">
+  <title>Suggestion Box — Foodie5000</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Foodie5000 home"><span class="brand-mark">f</span><span>foodie<br>5000<span class="brand-period">.</span></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span></span><span></span></button>
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home<span>01</span></a><a href="menu.html">The menu<span>02</span></a><a href="catering.html">Catering<span>03</span></a><a class="nav-cta" href="menu.html#combos">Order online <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main class="inner-page">
+    <section class="page-hero">
+      <p class="eyebrow"><span class="live-dot"></span> WHAT SHOULD WE TRY NEXT?</p>
+      <h1>Your ideas<br><span>belong here.</span></h1>
+      <p>Got a sauce idea, a spot we should visit, or something we could do better? Send it our way.</p>
+      <span class="page-number">06 / SUGGESTIONS</span>
+    </section>
+    <section class="standalone-content section-wrap">
+      <form class="booking-form standalone-form" data-demo-form>
+        <p class="eyebrow">DROP IT IN THE BOX</p>
+        <label for="suggestion-type">What's your idea about?</label>
+        <select id="suggestion-type" name="type" required>
+          <option value="" disabled selected>Choose a topic</option>
+          <option value="menu">Menu or sauce</option>
+          <option value="location">Truck location</option>
+          <option value="experience">Your experience</option>
+          <option value="other">Something else</option>
+        </select>
+        <label for="suggestion-name">Name <span>(optional)</span></label>
+        <input id="suggestion-name" name="name" type="text" autocomplete="name" placeholder="Leave blank to share anonymously">
+        <label for="suggestion-message">Your suggestion</label>
+        <textarea id="suggestion-message" name="suggestion" placeholder="We'd love to hear it…" required></textarea>
+        <button class="button button-orange" type="submit">Send suggestion <span aria-hidden="true">↗</span></button>
+        <p class="form-disclaimer">Demo form: submissions aren't sent or stored until a form service or backend is connected.</p>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <a class="brand" href="index.html"><span class="brand-mark">f</span><span>foodie<br>5000<span class="brand-period">.</span></span></a>
+    <p>Good food, wherever you find us.<br><span>© 2026 Foodie5000 · North Canton, OH</span></p>
+    <div class="footer-links"><a href="menu.html">Menu</a><a href="catering.html">Catering</a><a href="contact.html">Contact</a><a href="newsletter.html">Newsletter</a></div>
+  </footer>
+</body>
+</html>

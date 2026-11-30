@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171714">
+  <meta name="description" content="Explore foodie5000's crispy traditional wings, boneless wings, sides, drinks, and sauce lineup.">
+  <title>The Menu — foodie5000</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="foodie5000 home"><span class="brand-mark">f</span><span>foodie<br>5000<span class="brand-period">.</span></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span></span><span></span></button>
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home<span>01</span></a>
+      <a class="active" href="menu.html">The menu<span>02</span></a>
+      <a href="catering.html">Catering<span>03</span></a>
+      <a class="nav-cta" href="#combos">Order online <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main class="inner-page">
+    <section class="page-hero menu-hero">
+      <p class="eyebrow"><span class="live-dot"></span> FRESH OUT THE FRYER</p>
+      <h1>Pick your<br><span>wing thing.</span></h1>
+      <p>Made to order. Tossed in your favorite. Always worth the napkin situation.</p>
+      <span class="page-number">02 / THE MENU</span>
+    </section>
+
+    <section class="menu-content section-wrap">
+      <div class="menu-category">
+        <div class="category-title"><span>01</span><h2>Traditional wings</h2><span class="category-desc">Bone-in, crispy, classic.</span></div>
+        <div class="menu-row"><div><h3>6-piece</h3><p>One sauce · ranch or blue cheese</p></div><strong>$10</strong></div>
+        <div class="menu-row"><div><h3>10-piece</h3><p>Up to two sauces · ranch or blue cheese</p></div><strong>$15</strong></div>
+        <div class="menu-row"><div><h3>16-piece</h3><p>Up to two sauces · two dips</p></div><strong>$22</strong></div>
+      </div>
+      <div class="menu-category">
+        <div class="category-title"><span>02</span><h2>Boneless wings</h2><span class="category-desc">All the flavor, no bones.</span></div>
+        <div class="menu-row"><div><h3>6-piece</h3><p>One sauce · ranch or blue cheese</p></div><strong>$9</strong></div>
+        <div class="menu-row"><div><h3>10-piece</h3><p>Up to two sauces · ranch or blue cheese</p></div><strong>$14</strong></div>
+        <div class="menu-row"><div><h3>16-piece</h3><p>Up to two sauces · two dips</p></div><strong>$20</strong></div>
+      </div>
+      <div class="menu-category">
+        <div class="category-title"><span>03</span><h2>Sides & drinks</h2><span class="category-desc">Make it a whole thing.</span></div>
+        <div class="menu-row"><div><h3>Seasoned fries</h3><p>Golden, salty, just right</p></div><strong>$4</strong></div>
+        <div class="menu-row"><div><h3>Crunchy slaw</h3><p>Cool, crisp, house-dressed</p></div><strong>$4</strong></div>
+        <div class="menu-row"><div><h3>Mac & cheese</h3><p>Extra creamy, extra cozy</p></div><strong>$5</strong></div>
+        <div class="menu-row"><div><h3>Cold drink</h3><p>Rotating sodas and iced tea</p></div><strong>$3</strong></div>
+      </div>
+      <aside class="combo-card" id="combos">
+        <div><p class="eyebrow">THE CROWD FAVORITE</p><h2>Make it a <span>combo.</span></h2><p>Any 10-piece wings + fries + a cold drink.</p></div>
+        <strong>$20 <small>traditional</small><br>$19 <small>boneless</small></strong>
+        <a class="button button-orange" href="mailto:hello@foodie5000.example?subject=foodie5000%20order">Start an order <span aria-hidden="true">↗</span></a>
+      </aside>
+    </section>
+
+    <section class="sauce-section">
+      <div class="section-wrap">
+        <div class="section-heading"><div><p class="eyebrow">FIND YOUR HEAT</p><h2>Get sauced<span>.</span></h2></div><p>Choose your flavor, then choose your adventure.</p></div>
+        <div class="sauce-grid">
+          <div class="sauce-level"><span class="heat mild">01 · MILD</span><h3>Honey BBQ</h3><p>Sweet smoke, sticky finish.</p><h3>Garlic Parm</h3><p>Buttery, savory, zero regrets.</p></div>
+          <div class="sauce-level"><span class="heat medium">02 · MEDIUM</span><h3>Buffalo</h3><p>Tangy classic with a kick.</p><h3>Lemon Pepper</h3><p>Bright citrus, peppery crunch.</p></div>
+          <div class="sauce-level"><span class="heat hot">03 · HOT</span><h3>Nashville Hot</h3><p>Smoky heat that sticks around.</p><h3>Chipotle BBQ</h3><p>Deep smoke, warm slow burn.</p></div>
+          <div class="sauce-level"><span class="heat extra">04 · EXTRA HOT</span><h3>Wagon Burner</h3><p>Our habanero dare. Not for the shy.</p><h3>Dry rub option</h3><p>Ask for any flavor tossed dry.</p></div>
+        </div>
+        <p class="allergy-note"><strong>Food note:</strong> Ask our crew about ingredients and cross-contact before ordering. Wings are cooked in peanut oil. Gluten-free requests are not guaranteed due to shared prep and fryers. Menu and prices are sample content; confirm before launch.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="index.html"><span class="brand-mark">f</span><span>foodie<br>5000<span class="brand-period">.</span></span></a>
+    <p>Good food, wherever you find us.<br><span>© 2026 foodie5000 · North Canton, OH</span></p>
+    <div class="footer-links"><a href="index.html">Home</a><a href="catering.html">Catering</a><a href="contact.html">Contact</a><a href="newsletter.html">Newsletter</a><a href="suggestion.html">Suggestions</a></div>
+  </footer>
+</body>
+</html>

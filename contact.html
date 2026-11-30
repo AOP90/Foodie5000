@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171714">
+  <meta name="description" content="Contact Foodie5000 with questions, feedback, or a quick hello.">
+  <title>Contact — Foodie5000</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Foodie5000 home"><span class="brand-mark">f</span><span>foodie<br>5000<span class="brand-period">.</span></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span></span><span></span></button>
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home<span>01</span></a><a href="menu.html">The menu<span>02</span></a><a href="catering.html">Catering<span>03</span></a><a class="nav-cta" href="menu.html#combos">Order online <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main class="inner-page">
+    <section class="page-hero">
+      <p class="eyebrow"><span class="live-dot"></span> WE'RE ALL EARS</p>
+      <h1>Say <span>hello.</span></h1>
+      <p>Got a question about the menu, today's stop, or anything else? Drop us a note.</p>
+      <span class="page-number">04 / CONTACT</span>
+    </section>
+    <section class="standalone-content section-wrap">
+      <form class="booking-form standalone-form" data-demo-form>
+        <p class="eyebrow">SEND US A MESSAGE</p>
+        <label for="contact-name">Your name</label>
+        <input id="contact-name" name="name" type="text" autocomplete="name" placeholder="How should we address you?" required>
+        <label for="contact-email">Email address</label>
+        <input id="contact-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+        <label for="contact-message">Your message</label>
+        <textarea id="contact-message" name="message" placeholder="What's on your mind?" required></textarea>
+        <button class="button button-orange" type="submit">Send message <span aria-hidden="true">↗</span></button>
+        <p class="form-disclaimer">Demo form: submissions are not sent until a form service or backend is connected.</p>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <a class="brand" href="index.html"><span class="brand-mark">f</span><span>foodie<br>5000<span class="brand-period">.</span></span></a>
+    <p>Good food, wherever you find us.<br><span>© 2026 Foodie5000 · North Canton, OH</span></p>
+    <div class="footer-links"><a href="menu.html">Menu</a><a href="catering.html">Catering</a><a href="newsletter.html">Newsletter</a><a href="suggestion.html">Suggestions</a></div>
+  </footer>
+</body>
+</html>
